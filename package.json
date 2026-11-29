@@ -2,7 +2,7 @@
   "name": "amber-express",
   "private": true,
   "dependencies": {
-    "prettier-plugin-sort-json": "^4.1.1"
+    "prettier-plugin-sort-json": "^4.3.0"
   },
   "devDependencies": {
     "@prettier/plugin-xml": "^3.4.2",
